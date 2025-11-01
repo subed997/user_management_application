@@ -1,0 +1,83 @@
+2025-10-23 14:40:50,484 [background-preinit] INFO  o.h.validator.internal.util.Version               .<clinit>:21 - HV000001: Hibernate Validator 8.0.3.Final
+2025-10-23 14:40:50,660 [restartedMain] INFO  in.ashokit.Application                            .logStarting:53 - Starting Application using Java 24.0.2 with PID 7596 (D:\ashokit\31JRTP\31JRTPfiles\miniproject2\05-User-Mgmt-App\target\classes started by SONY in D:\ashokit\31JRTP\31JRTPfiles\miniproject2\05-User-Mgmt-App)
+2025-10-23 14:40:50,666 [restartedMain] INFO  in.ashokit.Application                            .logStartupProfileInfo:652 - No active profile set, falling back to 1 default profile: "default"
+2025-10-23 14:40:50,860 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor   .log:68 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-23 14:40:50,861 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor   .log:68 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-23 14:40:55,615 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate         .registerRepositoriesIn:145 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-23 14:40:55,849 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate         .registerRepositoriesIn:213 - Finished Spring Data repository scanning in 193 ms. Found 4 JPA repository interfaces.
+2025-10-23 14:40:59,237 [restartedMain] INFO  o.s.b.w.embedded.tomcat.TomcatWebServer           .initialize:111 - Tomcat initialized with port 8080 (http)
+2025-10-23 14:40:59,291 [restartedMain] INFO  o.apache.coyote.http11.Http11NioProtocol          .log:168 - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-23 14:40:59,300 [restartedMain] INFO  o.apache.catalina.core.StandardService            .log:168 - Starting service [Tomcat]
+2025-10-23 14:40:59,301 [restartedMain] INFO  org.apache.catalina.core.StandardEngine           .log:168 - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-10-23 14:40:59,520 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/]                .log:168 - Initializing Spring embedded WebApplicationContext
+2025-10-23 14:40:59,522 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext    .prepareWebApplicationContext:301 - Root WebApplicationContext: initialization completed in 8658 ms
+2025-10-23 14:41:01,243 [restartedMain] INFO  o.hibernate.jpa.internal.util.LogHelper           .logPersistenceUnitInformation:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-23 14:41:01,584 [restartedMain] INFO  org.hibernate.Version                             .logVersion:44 - HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-10-23 14:41:02,305 [restartedMain] INFO  o.h.c.internal.RegionFactoryInitiator             .initiateService:50 - HHH000026: Second-level cache disabled
+2025-10-23 14:41:04,571 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo               .addTransformer:87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-23 14:41:04,749 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource                .getConnection:109 - HikariPool-1 - Starting...
+2025-10-23 14:41:07,910 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool                 .checkFailFast:580 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e353a80
+2025-10-23 14:41:07,917 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource                .getConnection:122 - HikariPool-1 - Start completed.
+2025-10-23 14:41:08,574 [restartedMain] INFO  org.hibernate.orm.connections.pooling             .logConnectionInfo:163 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-23 14:41:11,682 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator                .initiateService:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-23 14:41:12,105 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean    .buildNativeEntityManagerFactory:447 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-23 14:41:16,754 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration.openEntityManagerInViewInterceptor:258 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-23 14:41:20,036 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer                .startServer:59 - LiveReload server is running on port 35729
+2025-10-23 14:41:20,089 [restartedMain] INFO  o.apache.coyote.http11.Http11NioProtocol          .log:168 - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-23 14:41:20,147 [restartedMain] INFO  o.s.b.w.embedded.tomcat.TomcatWebServer           .start:243 - Tomcat started on port 8080 (http) with context path '/'
+2025-10-23 14:41:20,183 [restartedMain] INFO  in.ashokit.Application                            .logStarted:59 - Started Application in 30.803 seconds (process running for 43.042)
+2025-10-23 14:42:26,359 [SpringApplicationShutdownHook] INFO  o.s.b.w.embedded.tomcat.GracefulShutdown          .shutDownGracefully:54 - Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-23 14:42:26,371 [tomcat-shutdown] INFO  o.s.b.w.embedded.tomcat.GracefulShutdown          .doShutdown:76 - Graceful shutdown complete
+2025-10-23 14:42:26,382 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean    .destroy:660 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-23 14:42:26,396 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource                .close:349 - HikariPool-1 - Shutdown initiated...
+2025-10-23 14:42:26,431 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource                .close:351 - HikariPool-1 - Shutdown completed.
+2025-10-23 14:42:43,043 [background-preinit] INFO  o.h.validator.internal.util.Version               .<clinit>:21 - HV000001: Hibernate Validator 8.0.3.Final
+2025-10-23 14:42:43,725 [restartedMain] INFO  in.ashokit.Application                            .logStarting:53 - Starting Application using Java 24.0.2 with PID 16496 (D:\ashokit\31JRTP\31JRTPfiles\miniproject2\05-User-Mgmt-App\target\classes started by SONY in D:\ashokit\31JRTP\31JRTPfiles\miniproject2\05-User-Mgmt-App)
+2025-10-23 14:42:43,732 [restartedMain] INFO  in.ashokit.Application                            .logStartupProfileInfo:652 - No active profile set, falling back to 1 default profile: "default"
+2025-10-23 14:42:44,259 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor   .log:68 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-23 14:42:44,260 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor   .log:68 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-23 14:42:54,727 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate         .registerRepositoriesIn:145 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-23 14:42:55,273 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate         .registerRepositoriesIn:213 - Finished Spring Data repository scanning in 452 ms. Found 4 JPA repository interfaces.
+2025-10-23 14:43:02,992 [restartedMain] INFO  o.s.b.w.embedded.tomcat.TomcatWebServer           .initialize:111 - Tomcat initialized with port 8080 (http)
+2025-10-23 14:43:03,104 [restartedMain] INFO  o.apache.coyote.http11.Http11NioProtocol          .log:168 - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-23 14:43:03,127 [restartedMain] INFO  o.apache.catalina.core.StandardService            .log:168 - Starting service [Tomcat]
+2025-10-23 14:43:03,128 [restartedMain] INFO  org.apache.catalina.core.StandardEngine           .log:168 - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-10-23 14:43:03,606 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/]                .log:168 - Initializing Spring embedded WebApplicationContext
+2025-10-23 14:43:03,608 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext    .prepareWebApplicationContext:301 - Root WebApplicationContext: initialization completed in 19345 ms
+2025-10-23 14:43:05,930 [restartedMain] INFO  o.hibernate.jpa.internal.util.LogHelper           .logPersistenceUnitInformation:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-23 14:43:09,067 [restartedMain] INFO  org.hibernate.Version                             .logVersion:44 - HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-10-23 14:43:09,712 [restartedMain] INFO  o.h.c.internal.RegionFactoryInitiator             .initiateService:50 - HHH000026: Second-level cache disabled
+2025-10-23 14:43:12,323 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo               .addTransformer:87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-23 14:43:12,541 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource                .getConnection:109 - HikariPool-1 - Starting...
+2025-10-23 14:43:15,663 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool                 .checkFailFast:580 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@dc5efcc
+2025-10-23 14:43:15,676 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource                .getConnection:122 - HikariPool-1 - Start completed.
+2025-10-23 14:43:16,395 [restartedMain] INFO  org.hibernate.orm.connections.pooling             .logConnectionInfo:163 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-23 14:43:23,182 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator                .initiateService:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-23 14:43:23,646 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean    .buildNativeEntityManagerFactory:447 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-23 14:43:29,204 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration.openEntityManagerInViewInterceptor:258 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-23 14:43:32,007 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer                .startServer:59 - LiveReload server is running on port 35729
+2025-10-23 14:43:32,084 [restartedMain] INFO  o.apache.coyote.http11.Http11NioProtocol          .log:168 - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-23 14:43:32,178 [restartedMain] INFO  o.s.b.w.embedded.tomcat.TomcatWebServer           .start:243 - Tomcat started on port 8080 (http) with context path '/'
+2025-10-23 14:43:32,222 [restartedMain] INFO  in.ashokit.Application                            .logStarted:59 - Started Application in 52.172 seconds (process running for 61.059)
+2025-10-23 15:13:08,169 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/]                .log:168 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-23 15:13:08,174 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet                 .initServletBean:532 - Initializing Servlet 'dispatcherServlet'
+2025-10-23 15:13:08,182 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet                 .initServletBean:554 - Completed initialization in 7 ms
+2025-10-23 15:13:08,338 [http-nio-8080-exec-1] INFO  in.ashokit.rest.MsgRestController                 .getWelcomeMsg:16 - executed
+2025-10-23 15:13:08,339 [http-nio-8080-exec-1] WARN  in.ashokit.rest.MsgRestController                 .getWelcomeMsg:19 - warning
+2025-10-23 15:13:08,339 [http-nio-8080-exec-1] ERROR in.ashokit.rest.MsgRestController                 .getWelcomeMsg:20 - error
+2025-10-23 18:46:00,655 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool                 .run:825 - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h9m42s571ms435µs900ns).
+2025-10-23 22:00:28,958 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool                 .run:825 - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h23m28s157ms752µs400ns).

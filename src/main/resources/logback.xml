@@ -1,0 +1,18 @@
+<configuration>
+    <appender name ="Rolling File"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>ashokit.log</file>
+         <encoder>
+            <pattern>%d [%thread] %-5level %-50logger{40}.%M:%L - %msg%n</pattern>
+          </encoder>
+        <rollingPolicy
+                class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>ashokit-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxFileSize>1GB</maxFileSize>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+    </appender>
+    <root level="INFO">
+        <appender-ref ref="Rolling File"/>
+    </root>
+</configuration>
